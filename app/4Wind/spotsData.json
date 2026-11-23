@@ -288,6 +288,28 @@
                 "preferred": false
             }
         },
+        {   "title": "Sardegna - Alghero - Panoramicams Spiaggia La Stalla",
+            "url": "https://panoramicams.com/la-stalla-mugoni-alghero",
+            "id": 1039,
+            "location": {
+                "name": "Shore Wind - Spiaggia La Stalla",
+                "address": "Str. Vicinale Sant'Igori",
+                "city": "Alghero",
+                "code": "07041",
+                "province": "SS",
+                "region": "Sardegna",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 40.61795047069238,
+                    "longitude": 8.201225039486218
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "panoramicams",
+                "preferred": false
+            }
+        },
         
         {
             "title": "Como Lake - Colico - Vedetta",
