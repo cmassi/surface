@@ -2135,8 +2135,74 @@
                 "region": "Var - Provence-Alpes-Côte d'Azur",
                 "country": "France",
                 "coordinate": {
-                    "latitude": 43.04929435639388,
-                    "longitude": 6.132101738516118
+                    "latitude": 43.09843266708536,
+                    "longitude": 5.810680260083261
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "France - Six Fours Les Plages - Le Brusc - Windguru",
+            "url": "https://www.windguru.cz/48623",
+            "id": 2062,
+            "location": {
+                "name": "La Cahute Gliss Center (Le Brusc)",
+                "address": "Cor du cros, Plage des Charmettes",
+                "city": "Six-Fours-les-Plages",
+                "code": "83140",
+                "province": "Tolone",
+                "region": "Var - Provence-Alpes-Côte d'Azur",
+                "country": "France",
+                "coordinate": {
+                    "latitude": 43.078970921690214,
+                    "longitude": 5.804012656508844
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "France - Sanary-sur-Mer - Brutal Beach - Windguru",
+            "url": "https://www.windguru.cz/824",
+            "id": 2063,
+            "location": {
+                "name": "Brutal Beach",
+                "address": "Plage de Bonnegrâce",
+                "city": "Sanary-sur-Mer",
+                "code": "83110",
+                "province": "Tolone",
+                "region": "Var - Provence-Alpes-Côte d'Azur",
+                "country": "France",
+                "coordinate": {
+                    "latitude": 43.112700655639756,
+                    "longitude": 5.810834070084784
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "France - Six Fours Les Plages - Bandol - Windguru",
+            "url": "https://www.windguru.cz/824",
+            "id": 2064,
+            "location": {
+                "name": "Bandol",
+                "address": "Avenue de la Liberation",
+                "city": "Bandol",
+                "code": "83150",
+                "province": "Tolone",
+                "region": "Var - Provence-Alpes-Côte d'Azur",
+                "country": "France",
+                "coordinate": {
+                    "latitude": 43.139137050734774,
+                    "longitude": 5.767969145741917
                 }
             },
             "metadata": {
