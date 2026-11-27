@@ -2190,7 +2190,7 @@
             }
         },
         {   "title": "France - Six Fours Les Plages - Bandol - Windguru",
-            "url": "https://www.windguru.cz/824",
+            "url": "https://www.windguru.cz/48620",
             "id": 2064,
             "location": {
                 "name": "Bandol",
@@ -2211,6 +2211,7 @@
                 "preferred": false
             }
         },
+        
         {   "title": "Holland - Aalsmeer - Isola del Surf - Windfinder",
             "url": "https://www.wsca.nl/weerstation/#tab-f45c5f282abd6fd26bc",
             "id": 2056,
