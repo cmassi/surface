@@ -2123,6 +2123,28 @@
                 "preferred": false
             }
         },
+        {   "title": "France - Six Fours Les Plages - La Coudouliere - Windguru",
+            "url": "https://www.windguru.cz/29464",
+            "id": 2061,
+            "location": {
+                "name": "La Coudouliere",
+                "address": "Cor de la Coudoulière",
+                "city": "Six-Fours-les-Plages",
+                "code": "83140",
+                "province": "Tolone",
+                "region": "Var - Provence-Alpes-Côte d'Azur",
+                "country": "France",
+                "coordinate": {
+                    "latitude": 43.04929435639388,
+                    "longitude": 6.132101738516118
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
         {   "title": "Holland - Aalsmeer - Isola del Surf - Windfinder",
             "url": "https://www.wsca.nl/weerstation/#tab-f45c5f282abd6fd26bc",
             "id": 2056,
