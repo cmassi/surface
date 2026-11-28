@@ -199,7 +199,28 @@
                 "preferred": false
             }
         },
-        
+        {   "title": "Sardegna - Rena Majore - Panoramicams Cala Pischina",
+            "url": "https://panoramicams.com/cala-pischina",
+            "id": 1040,
+            "location": {
+                "name": "Lello Bar",
+                "address": "Str. Cala Pischina Rena di Matteu",
+                "city": "Aglientu",
+                "code": "07020",
+                "province": "SS",
+                "region": "Sardegna",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.154957439313954,
+                    "longitude": 9.151409048242499
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "panoramicams",
+                "preferred": false
+            }
+        },
         {   "title": "Sardegna - Aglientu Naracu Nieddu Lu Litarroni - Panoramicams Marina delle Rose",
             "url": "https://panoramicams.com/lu-litarroni-marina-delle-rose",
             "id": 1010,
