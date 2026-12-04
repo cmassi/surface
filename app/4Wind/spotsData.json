@@ -816,6 +816,247 @@
                 "preferred": false
             }
         },
+        {   "title": "Lazio - Santa Marinella",
+            "url": "https://www.meteosantamarinella.it/webcamtab.php",
+            "id": 1043,
+            "location": {
+                "name": "Santa Marinella",
+                "address": "Lungomare G. Marconi",
+                "city": "Santa Marinella",
+                "code": "00058",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.02920812415573,
+                    "longitude": 11.83917880803852
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ladispoli - Circolo Nautico e Pesca - Skyline",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/circolo-nautico-di-ladispoli.html",
+            "id": 1044,
+            "location": {
+                "name": "Circolo Nautico e Pesca",
+                "address": "Lungomare Marco Polo, 1",
+                "city": "Ladispoli",
+                "code": "00055",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.94943592244917,
+                    "longitude": 12.072914667109089
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ladispoli - Hotel Miramare - Skyline",
+            "url": "https://www.skylinewebcams.com/en/webcam/italia/lazio/roma/ladispoli.html",
+            "id": 1045,
+            "location": {
+                "name": "Hotel Miramare",
+                "address": "Via Trieste, 3",
+                "city": "Ladispoli",
+                "code": "00055",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.94598191400159,
+                    "longitude": 12.078752443067042
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ladispoli - Marina di San Nicola - Skyline",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/ladispoli-roma.html",
+            "id": 1046,
+            "location": {
+                "name": "Marina di San Nicola",
+                "address": "Via Diana",
+                "city": "Marina di San Nicola, Ladispoli",
+                "code": "00055",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.931801567675976,
+                    "longitude": 12.11111647783022
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Fregene - Sogno del mare Surf School - Skyline",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/fregene.html",
+            "id": 1047,
+            "location": {
+                "name": "Sogno del mare Surf School",
+                "address": "Lungomare di Ponente",
+                "city": "Fregene",
+                "code": "00054",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.85539302705634,
+                    "longitude": 12.189752447941332
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Fregene - Point Break Surf School - Vedetta",
+            "url": "https://vedetta.org/webcam/italia/lazio/roma/fregene-sud",
+            "id": 1048,
+            "location": {
+                "name": "Point Break Surf School",
+                "address": "Piazza Pedaso, 1",
+                "city": "Fregene",
+                "code": "00054",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.83296897656461,
+                    "longitude": 12.203150473705298
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ostia - Skyline Lega Navale Italiana",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/lido-ostia.html",
+            "id": 1049,
+            "location": {
+                "name": "Lega Navale Italiana",
+                "address": "Lungomare Caio Duilio, 36",
+                "city": "Lido di Ostia",
+                "code": "00122",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.719607441435464,
+                    "longitude": 12.302130392543027
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Torvaianica - Skyline Kitesurfing Ostia",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/spiaggia-di-torvaianica.html",
+            "id": 1050,
+            "location": {
+                "name": "Kitesurfing Ostia - Scuola Kitesurf WingFoil",
+                "address": "Lungomare delle Sirene, 447",
+                "city": "Torvaianica",
+                "code": "00071",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.64363531663361,
+                    "longitude": 12.434603920437322
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Anzio - Vedetta",
+            "url": "https://vedetta.org/webcam/italia/lazio/roma/anzio-lido-di-cincinnato",
+            "id": 1051,
+            "location": {
+                "name": "Lido di Cincinnato",
+                "address": "Via delle Robinie",
+                "city": "Anzio",
+                "code": "00042",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.483185160334166,
+                    "longitude": 12.59425143990311
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Anzio - Skyline Bagni Tortuga",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/anzio.html",
+            "id": 1052,
+            "location": {
+                "name": "Bagni Tortuga",
+                "address": "Via Ardeatina, 103/105",
+                "city": "Anzio",
+                "code": "00042",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.47315617513498,
+                    "longitude": 12.60332897804191
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Terracina (Latina) - Skyline Coral Beach Club",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/latina/terracina.html",
+            "id": 1053,
+            "location": {
+                "name": "Coral Beach Club",
+                "address": "Viale Circe, 116",
+                "city": "Terracina",
+                "code": "04019",
+                "province": "LT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.28460594934691,
+                    "longitude": 13.23411148282062
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
         
         {   "title": "France - Hyères - Visione L’Almanarre (Sito Archeologico d'Olbia)",
             "url": "https://www.vision-environnement.com/live/player/hyeres30.php",
@@ -1936,6 +2177,249 @@
                 "coordinate": {
                     "latitude": 43.94625973011228,
                     "longitude": 8.13968601017468
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        
+        {   "title": "Lazio - Ladispoli - Windfinder",
+            "url": "https://it.windfinder.com/forecast/ladispoli",
+            "id": 2065,
+            "location": {
+                "name": "Ladispoli",
+                "address": "Lungomare Marco Polo",
+                "city": "Ladispoli",
+                "code": "00055",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.94989147591063,
+                    "longitude": 12.070021453005799
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ladispoli - Windfinder Campo di Mare",
+            "url": "https://it.windfinder.com/forecast/campo_di_mare_ladispoli",
+            "id": 2066,
+            "location": {
+                "name": "Ocean Surf Beach",
+                "address": "Lungomare dei Navigatori Etruschi",
+                "city": "Cerveteri",
+                "code": "00052",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.969565370740455,
+                    "longitude": 12.038621783966255
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Fregene - Windfinder",
+            "url": "https://it.windfinder.com/forecast/fregene",
+            "id": 2067,
+            "location": {
+                "name": "Fregene Lungomare",
+                "address": "Lungomare di Levante",
+                "city": "Fregene",
+                "code": "00054",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.84525730457561,
+                    "longitude": 12.195882018214094
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Fiumicino - Windfinder",
+            "url": "https://it.windfinder.com/forecast/mediterraneo-beach_fiumicino",
+            "id": 2068,
+            "location": {
+                "name": "Fiumicino Lungomare",
+                "address": "Lungomare della salute",
+                "city": "Fiumicino",
+                "code": "00054",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.76901723215717,
+                    "longitude": 12.220865476561352
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lido di Ostia - Windfinder",
+            "url": "https://it.windfinder.com/forecast/lido_di_ostia",
+            "id": 2069,
+            "location": {
+                "name": "Ostia Lungomare",
+                "address": "Lungomare Caio Duilio",
+                "city": "Lido di Ostia",
+                "code": "00122",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.71859524177825,
+                    "longitude": 12.301375826149679
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Torvaianica - Windfinder",
+            "url": "https://it.windfinder.com/forecast/torvaianica",
+            "id": 2070,
+            "location": {
+                "name": "Torvaianica",
+                "address": "Viale Spagna",
+                "city": "Torvaianica",
+                "code": "00071",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.620754372827584,
+                    "longitude": 12.460967703677218
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Anzio - Windfinder Lido di Cincinnato",
+            "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
+            "id": 2071,
+            "location": {
+                "name": "Lido di Cincinnato",
+                "address": "Via dei Lillà",
+                "city": "Anzio",
+                "code": "00042",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.48471959803809,
+                    "longitude": 12.592610724140158
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Anzio - Windfinder Porto di Anzio",
+            "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
+            "id": 2072,
+            "location": {
+                "name": "Porto di Anzio",
+                "address": "Molo Pamphilj",
+                "city": "Anzio",
+                "code": "00042",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.44941204885585,
+                    "longitude": 12.635008269022878
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Nettuno - Windfinder Marina di Nettuno",
+            "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
+            "id": 2073,
+            "location": {
+                "name": "Marina di Nettuno",
+                "address": "Via Antonio Gramsci",
+                "city": "Nettuno",
+                "code": "00048",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.455099158436965,
+                    "longitude": 12.65216970187545
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Terracina (Latina) - Windfinder Marina di Terracina",
+            "url": "https://it.windfinder.com/forecast/marina_di_terracina_lazio_italy",
+            "id": 2074,
+            "location": {
+                "name": "Marina di Terracina",
+                "address": "Via del Molo",
+                "city": "Terracina",
+                "code": "04019",
+                "province": "LT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.28266121804134,
+                    "longitude": 13.26069999529147
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Terracina (Latina) - Windguru Spiaggia di Levante",
+            "url": "https://www.windguru.cz/49041",
+            "id": 2075,
+            "location": {
+                "name": "Spiaggia di Levante",
+                "address": "Lungomare Matteotti",
+                "city": "Terracina",
+                "code": "04019",
+                "province": "LT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.287037284430966,
+                    "longitude": 13.259032759943
                 }
             },
             "metadata": {
