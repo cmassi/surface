@@ -465,6 +465,28 @@
                 "preferred": false
             }
         },
+        {   "title": "Como Lake - Bellagio - Skyline",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lombardia/como/lago-di-como-bellagio.html",
+            "id": 1042,
+            "location": {
+                "name": "Hotel Du Lac",
+                "address": "P.za Giuseppe Mazzini, 32",
+                "city": "Bellagio",
+                "code": "22021",
+                "province": "CO",
+                "region": "Lombardia",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 45.987483371966924,
+                    "longitude": 9.260663121720954
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
         {   "title": "Como Lake - Gera Lario e dintorni",
             "url": "https://www.meteoblue.com/it/tempo/webcams/gera-lario_italia_3176199",
             "id": 1020,
@@ -487,7 +509,7 @@
                 "preferred": false
             }
         },
-        {   "title": "Como Lake - Imbarcadero Lecco",
+        {   "title": "Como Lake - Imbarcadero Lecco - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lombardia/lecco/vista-lecco",
             "id": 1021,
             "location": {
@@ -506,6 +528,28 @@
             "metadata": {
                 "kind": "webcam",
                 "service": "vedetta",
+                "preferred": false
+            }
+        },
+        {   "title": "Como Lake - Canottieri di Lecco - Skyline",
+            "url": "https://www.skylinewebcams.com/it/webcam/italia/lombardia/lecco/lecco-lago-di-como.html",
+            "id": 1041,
+            "location": {
+                "name": "Canottieri di Lecco",
+                "address": "Via Francesco Nullo, 2",
+                "city": "Lecco",
+                "code": "23900",
+                "province": "LC",
+                "region": "Lombardia",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 45.85271126292514,
+                    "longitude": 9.387303727689405
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "skylinewebcams",
                 "preferred": false
             }
         },
