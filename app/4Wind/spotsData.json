@@ -816,7 +816,28 @@
                 "preferred": false
             }
         },
-        {   "title": "Lazio - Santa Marinella",
+        
+        {   "title": "Lazio - Tarquinia - YouTube",
+            "url": "https://www.youtube.com/watch?v=0WNvpB8TGBE",
+            "id": 1055,
+            "location": {
+                "name": "Stabilimento balneare La Pineta",
+                "address": "Lungomare dei Tirreni, 7",
+                "city": "Tarquinia",
+                "code": "01016",
+                "province": "VT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.21788919457305,
+                    "longitude": 11.707920994074698
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },        {   "title": "Lazio - Santa Marinella",
             "url": "https://www.meteosantamarinella.it/webcamtab.php",
             "id": 1043,
             "location": {
@@ -922,6 +943,27 @@
             "metadata": {
                 "kind": "webcam",
                 "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Fregene - Vela Sporting Club",
+            "url": "https://www.povelasrtingclub.it/pages/la-nostra-stazione-meteo",
+            "id": 1054,
+            "location": {
+                "name": "Vela Sporting Club",
+                "address": "Lungomare di Levante, 28",
+                "city": "Fregene",
+                "code": "00054",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.850575285333285,
+                    "longitude": 12.192567620132676
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
                 "preferred": false
             }
         },
@@ -2186,6 +2228,50 @@
             }
         },
         
+        {   "title": "Lazio - Tarquinia - Windfinder AssoNautica",
+            "url": "https://it.windfinder.com/forecast/assonautica-tarquinia",
+            "id": 2076,
+            "location": {
+                "name": "AssoNautica",
+                "address": "Lido di Tarquinia",
+                "city": "Tarquinia",
+                "code": "01016",
+                "province": "VT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.214788955536505,
+                    "longitude": 11.70851700747909
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Tarquinia - WindyCom",
+            "url": "https://www.windy.com/42.224/11.706?41.652,11.706,8,p:wind",
+            "id": 2077,
+            "location": {
+                "name": "Tarquinia",
+                "address": "Lungomare dei giardini",
+                "city": "Tarquinia",
+                "code": "01016",
+                "province": "VT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.22324519618666,
+                    "longitude": 11.703307057964786
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windycom",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Ladispoli - Windfinder",
             "url": "https://it.windfinder.com/forecast/ladispoli",
             "id": 2065,
