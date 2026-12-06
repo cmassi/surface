@@ -201,7 +201,7 @@
         },
         {   "title": "Sardegna - Rena Majore - Panoramicams Cala Pischina",
             "url": "https://panoramicams.com/cala-pischina",
-            "id": 1040,
+            "id": 1010,
             "location": {
                 "name": "Lello Bar",
                 "address": "Str. Cala Pischina Rena di Matteu",
@@ -223,7 +223,7 @@
         },
         {   "title": "Sardegna - Aglientu Naracu Nieddu Lu Litarroni - Panoramicams Marina delle Rose",
             "url": "https://panoramicams.com/lu-litarroni-marina-delle-rose",
-            "id": 1010,
+            "id": 1011,
             "location": {
                 "name": "La terrazza sul mare",
                 "address": "Località Naracu Nieddu",
@@ -245,7 +245,7 @@
         },
         {   "title": "Sardegna - Vignola - Panoramicams Aglientu",
             "url": "https://panoramicams.com/vignola-mare-aglientu",
-            "id": 1011,
+            "id": 1012,
             "location": {
                 "name": "Pirati dei Caraibi",
                 "address": "Lungomare",
@@ -267,7 +267,7 @@
         },
         {   "title": "Sardegna - Badesi - Vedetta",
             "url": "https://vedetta.org/webcam/italia/sardegna/sassari/badesi",
-            "id": 1012,
+            "id": 1013,
             "location": {
                 "name": "Sardini Action",
                 "address": "Li Junchi",
@@ -289,7 +289,7 @@
         },
         {   "title": "Sardegna - Valledoria - Panoramicams La Ciaccia",
             "url": "https://panoramicams.com/maragnani-valledoria",
-            "id": 1013,
+            "id": 1014,
             "location": {
                 "name": "International Camping Valledoria",
                 "address": "Via La Ciaccia, 39",
@@ -311,7 +311,7 @@
         },
         {   "title": "Sardegna - Alghero - Panoramicams Spiaggia La Stalla",
             "url": "https://panoramicams.com/la-stalla-mugoni-alghero",
-            "id": 1039,
+            "id": 1015,
             "location": {
                 "name": "Shore Wind - Spiaggia La Stalla",
                 "address": "Str. Vicinale Sant'Igori",
@@ -348,7 +348,7 @@
                     "longitude": 9.374003857275481
                 }
             },
-            "id": 1014,
+            "id": 1016,
             "metadata": {
                 "kind": "webcam",
                 "service": "vedetta",
@@ -357,7 +357,7 @@
         },
         {   "title": "Como Lake - Colico - Nausika Yacht",
             "url": "https://stream-meteoproject.eu/weathercam-player.php?code=87",
-            "id": 1015,
+            "id": 1017,
             "location": {
                 "name": "Nausika Yacht",
                 "address": "Via Montecchio Nord, 21",
@@ -379,7 +379,7 @@
         },
         {   "title": "Como Lake - Colico e dintorni - Meteoblue",
             "url": "https://www.meteoblue.com/it/tempo/webcams/colico_italia_3178451",
-            "id": 1016,
+            "id": 1018,
             "location": {
                 "name": "Vicino a Colico",
                 "address": "",
@@ -401,7 +401,7 @@
         },
         {   "title": "Como Lake - Cremia - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lombardia/como/cremia",
-            "id": 1017,
+            "id": 1019,
             "location": {
                 "name": "Hotel Lumin",
                 "address": "Frazione San Vito, 158",
@@ -423,7 +423,7 @@
         },
         {   "title": "Como Lake - Dervio - Vedetta",
             "url": "https://vedetta.org/en/webcam/italia/lombardia/lecco/dervio-valmadrera",
-            "id": 1018,
+            "id": 1020,
             "location": {
                 "name": "Bar Il Pontile",
                 "address": "Via alla Darsena, 16",
@@ -445,7 +445,7 @@
         },
         {   "title": "Como Lake - Dervio - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lombardia/lecco/dervio-sud",
-            "id": 1019,
+            "id": 1021,
             "location": {
                 "name": "Adrena KiteSurf School",
                 "address": "Via degli Ulivi 5",
@@ -467,7 +467,7 @@
         },
         {   "title": "Como Lake - Bellagio - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lombardia/como/lago-di-como-bellagio.html",
-            "id": 1042,
+            "id": 1022,
             "location": {
                 "name": "Hotel Du Lac",
                 "address": "P.za Giuseppe Mazzini, 32",
@@ -489,7 +489,7 @@
         },
         {   "title": "Como Lake - Gera Lario e dintorni",
             "url": "https://www.meteoblue.com/it/tempo/webcams/gera-lario_italia_3176199",
-            "id": 1020,
+            "id": 1023,
             "location": {
                 "name": "Vicino a Gera Lario",
                 "address": "",
@@ -511,7 +511,7 @@
         },
         {   "title": "Como Lake - Imbarcadero Lecco - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lombardia/lecco/vista-lecco",
-            "id": 1021,
+            "id": 1024,
             "location": {
                 "name": "Imbarcadero Lecco",
                 "address": "Lungolario Cesare Battisti, 3",
@@ -533,7 +533,7 @@
         },
         {   "title": "Como Lake - Canottieri di Lecco - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lombardia/lecco/lecco-lago-di-como.html",
-            "id": 1041,
+            "id": 1025,
             "location": {
                 "name": "Canottieri di Lecco",
                 "address": "Via Francesco Nullo, 2",
@@ -555,7 +555,7 @@
         },
         {   "title": "Como Lake - Windsurf Club Valmadrera",
             "url": "https://wcv.it/live-webcam",
-            "id": 1022,
+            "id": 1026,
             "location": {
                 "name": "Valmadrera Nord e Sud [WCV]",
                 "address": "Frazione Parè, 87",
@@ -577,7 +577,7 @@
         
         {   "title": "Garda Lake - Malcesine",
             "url": "https://stream-meteoproject.eu/weathercam-player.php?code=14",
-            "id": 1023,
+            "id": 1027,
             "location": {
                 "name": "Fraglia Vela Malcesine",
                 "address": "Via Gardesana, 205",
@@ -599,7 +599,7 @@
         },
         {   "title": "Garda Lake - Tignale - Vedetta Porto",
             "url": "https://vedetta.org/webcam/italia/lombardia/brescia/porto-tignale",
-            "id": 1024,
+            "id": 1028,
             "location": {
                 "name": "Porto di Tignale",
                 "address": "Strada Statale Gardesana Occidentale, 92",
@@ -621,7 +621,7 @@
         },
         {   "title": "Garda Lake - Tignale - Vedetta PraDeLaFam",
             "url": "https://vedetta.org/webcam/italia/lombardia/brescia/tignale-pra-de-la-fam",
-            "id": 1025,
+            "id": 1029,
             "location": {
                 "name": "B&B Torre Degli Ulivi",
                 "address": "Via Gardesana Occidentale, Loc. Pra de la Fam, Porto di Tignale",
@@ -644,7 +644,7 @@
 
         {   "title": "Liguria - Andora - Tortuga Beach - Vedetta",
             "url": "https://vedetta.org/webcam/italia/liguria/savona/andora",
-            "id": 1026,
+            "id": 1030,
             "location": {
                 "name": "Tortuga Beach",
                 "address": "V. Aurelia, 45",
@@ -666,7 +666,7 @@
         },
         {   "title": "Liguria - Andora - La Baracca - IpCamLive",
             "url": "https://www.ipcamlive.com/labaraccaandora",
-            "id": 1027,
+            "id": 1031,
             "location": {
                 "name": "La Baracca",
                 "address": "SS 1",
@@ -687,7 +687,7 @@
         },
         {   "title": "Liguria - Imperia - Bagni Oneglio",
             "url": "https://bagnioneglio.it/webcam-meteo-imperia",
-            "id": 1028,
+            "id": 1032,
             "location": {
                 "name": "Bagni Oneglio",
                 "address": "Via Scarincio, 31",
@@ -708,7 +708,7 @@
         },
         {   "title": "Veneto - Sottomarina - Centro Astoria",
             "url": "https://www.centroastoria.it/webcam/",
-            "id": 1029,
+            "id": 1033,
             "location": {
                 "name": "Beach Astoria - Bagni Sottomarina",
                 "address": "Lungomare Adriatico, 29",
@@ -729,7 +729,7 @@
         },
         {   "title": "Veneto - Sottomarina - Visione Bagni Miki",
             "url": "https://www.vision-environnement.com/it/webcam/italia/venetie/3953-chioggia",
-            "id": 1030,
+            "id": 1034,
             "location": {
                 "name": "Bagni Miki Sottomarina",
                 "address": "Via Sebastiano Venier, 8",
@@ -752,7 +752,7 @@
         
         {   "title": "Liguria - Cavi di Lavagna - Vedetta",
             "url": "https://vedetta.org/webcam/italia/liguria/genova/cavi-di-lavagna",
-            "id": 1031,
+            "id": 1035,
             "location": {
                 "name": "La Baracca",
                 "address": "Via Alla Spiaggia, Piazza Nazario Sauro",
@@ -774,7 +774,7 @@
         },
         {   "title": "Liguria - Savona - Visione Spiaggia di Zinola",
             "url": "https://www.vision-environnement.com/it/webcam/italia/ligurie/3920-savona",
-            "id": 1032,
+            "id": 1036,
             "location": {
                 "name": "Spiaggia di Zinola",
                 "address": "Lungomare dei Ceramisti",
@@ -796,7 +796,7 @@
         },
         {   "title": "Liguria - Sori - Vedetta",
             "url": "https://vedetta.org/webcam/italia/liguria/genova/sori",
-            "id": 1033,
+            "id": 1037,
             "location": {
                 "name": "Spiaggia Libera di Sori",
                 "address": "Via Cavour, 1",
@@ -819,7 +819,7 @@
         
         {   "title": "Lazio - Tarquinia - YouTube",
             "url": "https://www.youtube.com/watch?v=0WNvpB8TGBE",
-            "id": 1055,
+            "id": 1038,
             "location": {
                 "name": "Stabilimento balneare La Pineta",
                 "address": "Lungomare dei Tirreni, 7",
@@ -839,7 +839,7 @@
             }
         },        {   "title": "Lazio - Santa Marinella",
             "url": "https://www.meteosantamarinella.it/webcamtab.php",
-            "id": 1043,
+            "id": 1039,
             "location": {
                 "name": "Santa Marinella",
                 "address": "Lungomare G. Marconi",
@@ -860,7 +860,7 @@
         },
         {   "title": "Lazio - Ladispoli - Circolo Nautico e Pesca - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/circolo-nautico-di-ladispoli.html",
-            "id": 1044,
+            "id": 1040,
             "location": {
                 "name": "Circolo Nautico e Pesca",
                 "address": "Lungomare Marco Polo, 1",
@@ -882,7 +882,7 @@
         },
         {   "title": "Lazio - Ladispoli - Hotel Miramare - Skyline",
             "url": "https://www.skylinewebcams.com/en/webcam/italia/lazio/roma/ladispoli.html",
-            "id": 1045,
+            "id": 1041,
             "location": {
                 "name": "Hotel Miramare",
                 "address": "Via Trieste, 3",
@@ -904,7 +904,7 @@
         },
         {   "title": "Lazio - Ladispoli - Marina di San Nicola - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/ladispoli-roma.html",
-            "id": 1046,
+            "id": 1042,
             "location": {
                 "name": "Chalet Al Mare",
                 "address": "Via Diana",
@@ -926,7 +926,7 @@
         },
         {   "title": "Lazio - Ladispoli - Marina di San Nicola",
             "url": "https://stazioni3.soluzionimeteo.it/freekitermsn/indexMobile.php",
-            "id": 1059,
+            "id": 1043,
             "location": {
                 "name": "Circolo Velico Marina di San Nicola",
                 "address": "Vicolo Passaggio a Ponente",
@@ -947,7 +947,7 @@
         },
         {   "title": "Lazio - Fregene - Sogno del mare Surf School - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/fregene.html",
-            "id": 1047,
+            "id": 1044,
             "location": {
                 "name": "Sogno del mare Surf School",
                 "address": "Lungomare di Ponente",
@@ -969,7 +969,7 @@
         },
         {   "title": "Lazio - Fregene - Vela Sporting Club",
             "url": "https://www.povelasrtingclub.it/pages/la-nostra-stazione-meteo",
-            "id": 1054,
+            "id": 1045,
             "location": {
                 "name": "Vela Sporting Club",
                 "address": "Lungomare di Levante, 28",
@@ -990,7 +990,7 @@
         },
         {   "title": "Lazio - Fregene - Point Break Surf School - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lazio/roma/fregene-sud",
-            "id": 1048,
+            "id": 1046,
             "location": {
                 "name": "Point Break Surf School",
                 "address": "Piazza Pedaso, 1",
@@ -1012,7 +1012,7 @@
         },
         {   "title": "Lazio - Ostia - Skyline Lega Navale Italiana",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/lido-ostia.html",
-            "id": 1049,
+            "id": 1047,
             "location": {
                 "name": "Lega Navale Italiana",
                 "address": "Lungomare Caio Duilio, 36",
@@ -1034,7 +1034,7 @@
         },
         {   "title": "Lazio - Torvaianica - Skyline Kitesurfing Ostia",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/spiaggia-di-torvaianica.html",
-            "id": 1050,
+            "id": 1048,
             "location": {
                 "name": "Kitesurfing Ostia - Scuola Kitesurf WingFoil",
                 "address": "Lungomare delle Sirene, 447",
@@ -1056,7 +1056,7 @@
         },
         {   "title": "Lazio - Anzio - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lazio/roma/anzio-lido-di-cincinnato",
-            "id": 1051,
+            "id": 1049,
             "location": {
                 "name": "Lido di Cincinnato",
                 "address": "Via delle Robinie",
@@ -1078,7 +1078,7 @@
         },
         {   "title": "Lazio - Anzio - Skyline Bagni Tortuga",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/anzio.html",
-            "id": 1052,
+            "id": 1050,
             "location": {
                 "name": "Bagni Tortuga",
                 "address": "Via Ardeatina, 103/105",
@@ -1100,7 +1100,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Skyline Coral Beach Club",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/latina/terracina.html",
-            "id": 1053,
+            "id": 1051,
             "location": {
                 "name": "Coral Beach Club",
                 "address": "Viale Circe, 116",
@@ -1123,7 +1123,7 @@
 
         {   "title": "Molise - Termoli - Vistalive Spiaggia Sant’Antonio",
             "url": "https://vistalive.it/termoli-lungomare",
-            "id": 1056,
+            "id": 1052,
             "location": {
                 "name": "Termoli Spiaggia Sant’Antonio",
                 "address": "Lungomare Colombo",
@@ -1144,7 +1144,7 @@
         },
         {   "title": "Molise - Termoli - Vistalive Trabucco",
             "url": "https://vistalive.it/termoli-trabucco",
-            "id": 1057,
+            "id": 1053,
             "location": {
                 "name": "Termoli Trabucco",
                 "address": "Viale dei Trabucchi",
@@ -1165,7 +1165,7 @@
         },
         {   "title": "Molise - Termoli - Vedetta Circolo Velico",
             "url": "https://vedetta.org/webcam/italia/molise/campobasso/termoli-circolo-velico",
-            "id": 1058,
+            "id": 1054,
             "location": {
                 "name": "Termoli Circolo Velico",
                 "address": "Viale Marinai d'Italia",
@@ -1185,10 +1185,32 @@
                 "preferred": false
             }
         },
+
+        {   "title": "Spain - Lanzarote - Famara",
+            "url": "https://www.redstarsurf.com/famara-live-web-cam",
+            "id": 1200,
+            "location": {
+                "name": "Red Star Surf School Lanzarote",
+                "address": "Avenida el Marinero 9",
+                "city": "Caleta de Famara",
+                "code": "35558",
+                "province": "Las Palmas",
+                "region": "Canary Islands",
+                "country": "Spain",
+                "coordinate": {
+                    "latitude": 29.117046007543074,
+                    "longitude": -13.564345340161154
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },
         
         {   "title": "France - Hyères - Visione L’Almanarre (Sito Archeologico d'Olbia)",
             "url": "https://www.vision-environnement.com/live/player/hyeres30.php",
-            "id": 1034,
+            "id": 1300,
             "location": {
                 "name": "L’Almanarre (Olbia)",
                 "address": "Rte du Sel",
@@ -1210,7 +1232,7 @@
         },
         {   "title": "France - Hyères - L’Almanarre - Visione Les Estagnets (La Mandrague)",
             "url": "https://www.vision-environnement.com/live/player/hyereskite.php",
-            "id": 1035,
+            "id": 1301,
             "location": {
                 "name": "Kite Center",
                 "address": "Rte du Sel",
@@ -1232,7 +1254,7 @@
         },
         {   "title": "France - Hyères - Visione Plage de l'Ayguade (La Bergerie)",
             "url": "https://www.vision-environnement.com/live/player/hyeres20.php",
-            "id": 1036,
+            "id": 1302,
             "location": {
                 "name": "Hyères Ayguade",
                 "address": "Plage de l'Ayguade, Bd des Girelles",
@@ -1253,30 +1275,9 @@
             }
         },
         
-        {   "title": "Spain - Lanzarote - Famara",
-            "url": "https://www.redstarsurf.com/famara-live-web-cam",
-            "id": 1037,
-            "location": {
-                "name": "Red Star Surf School Lanzarote",
-                "address": "Avenida el Marinero 9",
-                "city": "Caleta de Famara",
-                "code": "35558",
-                "province": "Las Palmas",
-                "region": "Canary Islands",
-                "country": "Spain",
-                "coordinate": {
-                    "latitude": 29.117046007543074,
-                    "longitude": -13.564345340161154
-                }
-            },
-            "metadata": {
-                "kind": "webcam",
-                "preferred": false
-            }
-        },
         {   "title": "Holland - Aalsmeer - Isola del Surf - Heelhollandkijkt",
             "url": "https://www.wsca.nl/weerstation",
-            "id": 1038,
+            "id": 1400,
             "location": {
                 "name": "Windsurf Club Aalsmeer",
                 "address": "Kudelstaartseweg 20",
@@ -1631,7 +1632,7 @@
         },
         {   "title": "Sardegna - S'Antioco - SaBarra - Windguru",
             "url": "https://www.windguru.cz/288816",
-            "id": 2058,
+            "id": 2016,
             "location": {
                 "name": "Windsurfing Club SaBarra",
                 "address": "Via Ciusa, Provincia del Sulcis",
@@ -1654,7 +1655,7 @@
         
         {   "title": "Como Lake - BrevaGuru",
             "url": "https://brevaguru.com/it/comolake_winds_forecasts/map",
-            "id": 2016,
+            "id": 2017,
             "location": {
                 "name": "BrevaGuru",
                 "address": "",
@@ -1675,7 +1676,7 @@
         },
         {   "title": "Como Lake - Colico - Windguru",
             "url": "https://www.windguru.cz/766",
-            "id": 2017,
+            "id": 2018,
             "location": {
                 "name": "Spiaggia Ontano",
                 "address": "Via Montecchio Nord, 25",
@@ -1697,7 +1698,7 @@
         },
         {   "title": "Como Lake - Colico - Windfinder",
             "url": "https://www.windfinder.com/forecast/lake_como_colico",
-            "id": 2018,
+            "id": 2019,
             "location": {
                 "name": "Spiaggia Ontano",
                 "address": "Via Montecchio Nord, 25",
@@ -1719,7 +1720,7 @@
         },
         {   "title": "Como Lake - Colico - WindyApp",
             "url": "https://windy.app/forecast2/spot/420/Colico",
-            "id": 2019,
+            "id": 2020,
             "location": {
                 "name": "Spiaggia Ontano",
                 "address": "Via Montecchio Nord, 25",
@@ -1741,7 +1742,7 @@
         },
         {   "title": "Como Lake - Gera Lario (La Punta) - Windguru",
             "url": "https://www.windguru.cz/142053",
-            "id": 2020,
+            "id": 2021,
             "location": {
                 "name": "Gera Lario (La Punta)",
                 "address": "Via la Punta",
@@ -1763,7 +1764,7 @@
         },
         {   "title": "Como Lake - Gera Lario (La Punta) - WeatherCloud",
             "url": "https://app.weathercloud.net/map#9563786835",
-            "id": 2021,
+            "id": 2022,
             "location": {
                 "name": "Casa privata di Anna",
                 "address": "Via la Punta, 2",
@@ -1784,7 +1785,7 @@
         },
         {   "title": "Como Lake - Gera Lario - Windfinder Superforecast",
             "url": "https://it.windfinder.com/weatherforecast/lake_como_gera_lario",
-            "id": 2022,
+            "id": 2023,
             "location": {
                 "name": "Spiaggetta Al Pontile",
                 "address": "",
@@ -1806,7 +1807,7 @@
         },
         {   "title": "Como Lake - Gera Lario - Windy",
             "url": "https://www.windy.com/46.167/9.374/arome?arome,gust,46.049,9.374,10,p:wind",
-            "id": 2023,
+            "id": 2024,
             "location": {
                 "name": "Gera Lario",
                 "address": "",
@@ -1828,7 +1829,7 @@
         },
         {   "title": "Como Lake - Gera Lario - WindyApp",
             "url": "https://windy.app/forecast2/spot/418/Gera+Lario",
-            "id": 2024,
+            "id": 2025,
             "location": {
                 "name": "Gera Lario",
                 "address": "",
@@ -1850,7 +1851,7 @@
         },
         {   "title": "Como Lake - Gera Lario - Meteo Aereonatica Militare",
             "url": "https://www.meteoam.it/it/meteo-citta/gera-lario",
-            "id": 2025,
+            "id": 2026,
             "location": {
                 "name": "Meteo Aereonatica Militare",
                 "address": "",
@@ -1872,7 +1873,7 @@
         },
         {   "title": "Como Lake - Gera Lario - CML - Tabo Surf",
             "url": "http://www.centrometeolombardo.com/moduli/stazioni.php?geralario",
-            "id": 2026,
+            "id": 2027,
             "location": {
                 "name": "Tabo Surf",
                 "address": "Via Prato del Vento, 6",
@@ -1894,7 +1895,7 @@
         },
         {   "title": "Como Lake - Dervio - Windguru",
             "url": "https://www.windguru.cz/186114",
-            "id": 2027,
+            "id": 2028,
             "location": {
                 "name": "Bar Il Pontile",
                 "address": "Via alla Darsena, 16",
@@ -1916,7 +1917,7 @@
         },
         {   "title": "Como Lake - Dervio - Windfinder Superforecast",
             "url": "https://it.windfinder.com/weatherforecast/dervio_lake_como",
-            "id": 2028,
+            "id": 2029,
             "location": {
                 "name": "Bar Il Pontile",
                 "address": "Via alla Darsena, 16",
@@ -1938,7 +1939,7 @@
         },
         {   "title": "Como Lake - Dervio - Windfinder Widget",
             "url": "https://www.windfinder.com/widget/forecast/dervio_lake_como?unit_wind=kts&unit_temperature=c&unit_wave=m&unit_rain=mm&unit_pressure=hPa&days=10&show_day=0&show_waves=0&domain=www.windfinder.com",
-            "id": 2029,
+            "id": 2030,
             "location": {
                 "name": "Bar Il Pontile",
                 "address": "Via alla Darsena, 16",
@@ -1960,7 +1961,7 @@
         },
         {   "title": "Como Lake - Dervio - CML - Bar Pontile MeteoLecco.it",
             "url": "http://www.centrometeolombardo.com/moduli/stazioni.php?dervio",
-            "id": 2030,
+            "id": 2031,
             "location": {
                 "name": "Bar Il Pontile",
                 "address": "Via alla Darsena, 16",
@@ -1982,7 +1983,7 @@
         },
         {   "title": "Como Lake - Dongo - CML - Circolo Velico Marvelia",
             "url": "http://www.centrometeolombardo.com/moduli/stazioni.php?dongo",
-            "id": 2031,
+            "id": 2032,
             "location": {
                 "name": "Circolo Velico Marvelia",
                 "address": "Località Bersaglio",
@@ -2004,7 +2005,7 @@
         },
         {   "title": "Como Lake - Mandello del Lario - CML - Lega Navale Mandello",
             "url": "http://www.centrometeolombardo.com/moduli/stazioni.php?mandello",
-            "id": 2032,
+            "id": 2033,
             "location": {
                 "name": "Lega Navale Italiana",
                 "address": "Via Pra Magno, 8,   ",
@@ -2026,7 +2027,7 @@
         },
         {   "title": "Como Lake - Abbadia Lariana - Windfinder Superforecast",
             "url": "https://it.windfinder.com/weatherforecast/abbadia-lariana_lago-di-como",
-            "id": 2033,
+            "id": 2034,
             "location": {
                 "name": "Parco Ulisse Guzzi",
                 "address": "Piazza della Costituzione Repubblicana, 135",
@@ -2048,7 +2049,7 @@
         },
         {   "title": "Como Lake - Abbadia Lariana - Windfinder Widget",
             "url": "https://www.windfinder.com/widget/forecast/abbadia-lariana_lago-di-como?unit_wind=kts&unit_temperature=c&unit_wave=m&unit_rain=mm&unit_pressure=hPa&days=10&show_day=0&show_waves=0&domain=www.windfinder.com",
-            "id": 2034,
+            "id": 2035,
             "location": {
                 "name": "Parco Ulisse Guzzi",
                 "address": "Piazza della Costituzione Repubblicana, 135",
@@ -2070,7 +2071,7 @@
         },
         {   "title": "Como Lake - Abbadia Lariana - CML - abbadiameteo.it",
             "url": "http://www.centrometeolombardo.com/moduli/stazioni.php?abbadia",
-            "id": 2035,
+            "id": 2036,
             "location": {
                 "name": "Parco Ulisse Guzzi",
                 "address": "Piazza della Costituzione Repubblicana, 135",
@@ -2092,7 +2093,7 @@
         },
         {   "title": "Como Lake - Valmadrera - Windguru",
             "url": "https://www.windguru.cz/1585",
-            "id": 2036,
+            "id": 2037,
             "location": {
                 "name": "Valmadrera",
                 "address": "Frazione Parè",
@@ -2114,7 +2115,7 @@
         },
         {   "title": "Como Lake - Valmadrera - Windfinder",
             "url": "https://it.windfinder.com/weatherforecast/valmadrera_caserta_lombardy_italy",
-            "id": 2037,
+            "id": 2038,
             "location": {
                 "name": "Valmadrera",
                 "address": "Frazione Parè",
@@ -2136,7 +2137,7 @@
         },
         {   "title": "Como Lake - Valmadrera - WindyApp",
             "url": "https://windy.app/forecast2/spot/5253059/Valma",
-            "id": 2038,
+            "id": 2039,
             "location": {
                 "name": "Valmadrera",
                 "address": "Frazione Parè",
@@ -2158,7 +2159,7 @@
         },
         {   "title": "Como Lake - Valmadrera - NotiWind",
             "url": "https://www.notiwind.com",
-            "id": 2053,
+            "id": 2040,
             "location": {
                 "name": "Valmadrera",
                 "address": "Frazione Parè",
@@ -2181,7 +2182,7 @@
         
         {   "title": "Garda Lake - Conca d'Oro - Windguru",
             "url": "https://www.windguru.cz/49193",
-            "id": 2039,
+            "id": 2041,
             "location": {
                 "name": "Duotone Pro Center",
                 "address": "Via Lungolago Conca d'Oro, 12",
@@ -2203,7 +2204,7 @@
         },
         {   "title": "Garda Lake - Conca d'Oro - Windfinder Superforecast",
             "url": "https://it.windfinder.com/weatherforecast/lake_garda_conca_d_oro_torbole",
-            "id": 2040,
+            "id": 2042,
             "location": {
                 "name": "Duotone Pro Center",
                 "address": "Via Lungolago Conca d'Oro, 12",
@@ -2225,7 +2226,7 @@
         },
         {   "title": "Garda Lake - Conca d'Oro - Windfinder Widget",
             "url": "https://www.windfinder.com/widget/forecast/lake_garda_conca_d_oro_torbole?unit_wind=kts&unit_temperature=c&unit_wave=m&unit_rain=mm&unit_pressure=hPa&days=10&show_day=0&show_waves=0&domain=www.windfinder.com",
-            "id": 2041,
+            "id": 2043,
             "location": {
                 "name": "Duotone Pro Center",
                 "address": "Via Lungolago Conca d'Oro, 12",
@@ -2247,7 +2248,7 @@
         },
         {   "title": "Garda Lake - Circolo Surf Torbole - WindyApp",
             "url": "https://windy.app/forecast2/spot/24446/Nago-Torbole",
-            "id": 2042,
+            "id": 2044,
             "location": {
                 "name": "Circolo Surf Torbole",
                 "address": "Via della Lova",
@@ -2270,7 +2271,7 @@
         
         {   "title": "Liguria - Albenga - Windguru",
             "url": "https://www.windguru.cz/48983",
-            "id": 2043,
+            "id": 2045,
             "location": {
                 "name": "Albenga",
                 "address": "Lungomare Cristoforo Colombo, 24",
@@ -2293,7 +2294,7 @@
         
         {   "title": "Liguria - Andora - Windguru",
             "url": "https://www.windguru.cz/48982",
-            "id": 2057,
+            "id": 2046,
             "location": {
                 "name": "Andora",
                 "address": "Via Vignetta 4",
@@ -2316,7 +2317,7 @@
         
         {   "title": "Lazio - Tarquinia - Windfinder AssoNautica",
             "url": "https://it.windfinder.com/forecast/assonautica-tarquinia",
-            "id": 2076,
+            "id": 2047,
             "location": {
                 "name": "AssoNautica",
                 "address": "Lido di Tarquinia",
@@ -2338,7 +2339,7 @@
         },
         {   "title": "Lazio - Tarquinia - WindyCom",
             "url": "https://www.windy.com/42.224/11.706?41.652,11.706,8,p:wind",
-            "id": 2077,
+            "id": 2048,
             "location": {
                 "name": "Tarquinia",
                 "address": "Lungomare dei giardini",
@@ -2360,7 +2361,7 @@
         },
         {   "title": "Lazio - Ladispoli - Windfinder",
             "url": "https://it.windfinder.com/forecast/ladispoli",
-            "id": 2065,
+            "id": 2049,
             "location": {
                 "name": "Ladispoli",
                 "address": "Lungomare Marco Polo",
@@ -2382,7 +2383,7 @@
         },
         {   "title": "Lazio - Ladispoli - Windfinder Campo di Mare",
             "url": "https://it.windfinder.com/forecast/campo_di_mare_ladispoli",
-            "id": 2066,
+            "id": 2050,
             "location": {
                 "name": "Ocean Surf Beach",
                 "address": "Lungomare dei Navigatori Etruschi",
@@ -2404,7 +2405,7 @@
         },
         {   "title": "Lazio - Fregene - Windfinder",
             "url": "https://it.windfinder.com/forecast/fregene",
-            "id": 2067,
+            "id": 2051,
             "location": {
                 "name": "Fregene Lungomare",
                 "address": "Lungomare di Levante",
@@ -2426,7 +2427,7 @@
         },
         {   "title": "Lazio - Fiumicino - Windfinder",
             "url": "https://it.windfinder.com/forecast/mediterraneo-beach_fiumicino",
-            "id": 2068,
+            "id": 2052,
             "location": {
                 "name": "Fiumicino Lungomare",
                 "address": "Lungomare della salute",
@@ -2448,7 +2449,7 @@
         },
         {   "title": "Lazio - Lido di Ostia - Windfinder",
             "url": "https://it.windfinder.com/forecast/lido_di_ostia",
-            "id": 2069,
+            "id": 2053,
             "location": {
                 "name": "Ostia Lungomare",
                 "address": "Lungomare Caio Duilio",
@@ -2470,7 +2471,7 @@
         },
         {   "title": "Lazio - Torvaianica - Windfinder",
             "url": "https://it.windfinder.com/forecast/torvaianica",
-            "id": 2070,
+            "id": 2054,
             "location": {
                 "name": "Torvaianica",
                 "address": "Viale Spagna",
@@ -2492,7 +2493,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Lido di Cincinnato",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2071,
+            "id": 2055,
             "location": {
                 "name": "Lido di Cincinnato",
                 "address": "Via dei Lillà",
@@ -2514,7 +2515,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Porto di Anzio",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2072,
+            "id": 2056,
             "location": {
                 "name": "Porto di Anzio",
                 "address": "Molo Pamphilj",
@@ -2536,7 +2537,7 @@
         },
         {   "title": "Lazio - Nettuno - Windfinder Marina di Nettuno",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2073,
+            "id": 2057,
             "location": {
                 "name": "Marina di Nettuno",
                 "address": "Via Antonio Gramsci",
@@ -2558,7 +2559,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windfinder Marina di Terracina",
             "url": "https://it.windfinder.com/forecast/marina_di_terracina_lazio_italy",
-            "id": 2074,
+            "id": 2058,
             "location": {
                 "name": "Marina di Terracina",
                 "address": "Via del Molo",
@@ -2580,7 +2581,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windguru Spiaggia di Levante",
             "url": "https://www.windguru.cz/49041",
-            "id": 2075,
+            "id": 2059,
             "location": {
                 "name": "Spiaggia di Levante",
                 "address": "Lungomare Matteotti",
@@ -2603,7 +2604,7 @@
         
         {   "title": "Molise - Termoli - Windfinder Rio Vivo",
             "url": "https://it.windfinder.com/forecast/termoli_rio-vivo",
-            "id": 2078,
+            "id": 2060,
             "location": {
                 "name": "Rio Vivo",
                 "address": "Passeggiata di Rio Vivo",
@@ -2625,7 +2626,7 @@
         },
         {   "title": "Molise - Termoli - Windguru",
             "url": "https://www.windguru.cz/19429",
-            "id": 2079,
+            "id": 2061,
             "location": {
                 "name": "Campomarino Lido",
                 "address": "Lungomare degli Aviatori",
@@ -2647,7 +2648,7 @@
         },
         {   "title": "Molise - Termoli - Windguru Kitebeach",
             "url": "https://www.windguru.cz/19429",
-            "id": 2080,
+            "id": 2062,
             "location": {
                 "name": "Kitebeach",
                 "address": "SS 16 Adriatica",
@@ -2670,7 +2671,7 @@
         
         {   "title": "Paros - Tsoukalia - Windfinder Superforecast",
             "url": "https://www.windfinder.com/weatherforecast/tsoukalia",
-            "id": 2044,
+            "id": 2100,
             "location": {
                 "name": "Tsoukalia Beach",
                 "address": "",
@@ -2692,7 +2693,7 @@
         },
         {   "title": "Paros - Tsoukalia - WindyApp",
             "url": "https://windy.app/forecast2/spot/5166885",
-            "id": 2045,
+            "id": 2101,
             "location": {
                 "name": "Tsoukalia Beach",
                 "address": "",
@@ -2714,7 +2715,7 @@
         },
         {   "title": "Paros - New Golden Beach - Windfinder Superforecast",
             "url": "https://www.windfinder.com/weatherforecast/paros_new_golden_beach",
-            "id": 2046,
+            "id": 2102,
             "location": {
                 "name": "New Golden Beach",
                 "address": "",
@@ -2736,7 +2737,7 @@
         },
         {   "title": "Paros - New Golden Beach - WindyApp",
             "url": "https://windy.app/forecast2/spot/9150291/New+Golden+Beach",
-            "id": 2047,
+            "id": 2103,
             "location": {
                 "name": "New Golden Beach",
                 "address": "",
@@ -2758,7 +2759,7 @@
         },
         {   "title": "Greece - Lefkada - Agios Ioannis - Windguru",
             "url": "https://www.windguru.cz/49203",
-            "id": 2048,
+            "id": 2104,
             "location": {
                 "name": "Agios Ioannis",
                 "address": "",
@@ -2780,7 +2781,7 @@
         },
         {   "title": "Greece - Lefkada - Agios Ioannis - WindyApp",
             "url": "https://windy.app/forecast2/spot/8522893/Agios+Ioannis+Lefkada",
-            "id": 2049,
+            "id": 2105,
             "location": {
                 "name": "Agios Ioannis",
                 "address": "",
@@ -2802,7 +2803,7 @@
         },
         {   "title": "Greece - Lefkada - Agios Ioannis - WindyCom",
             "url": "https://www.windy.com/38.842/20.682/arome?arome,gust,38.842,20.682,10,p:wind",
-            "id": 2054,
+            "id": 2106,
             "location": {
                 "name": "Agios Ioannis",
                 "address": "",
@@ -2824,7 +2825,7 @@
         },
         {   "title": "Greece - Lefkada - Vasiliki - WindyApp",
             "url": "https://windy.app/forecast2/spot/415539",
-            "id": 2050,
+            "id": 2107,
             "location": {
                 "name": "Vasiliki",
                 "address": "",
@@ -2846,7 +2847,7 @@
         },
         {   "title": "Greece - Lefkada - Vasiliki - WindyCom",
             "url": "https://www.windy.com/38.631/20.600/arome?arome,gust,38.631,20.600,10,p:wind",
-            "id": 2055,
+            "id": 2108,
             "location": {
                 "name": "Vasiliki",
                 "address": "",
@@ -2869,7 +2870,7 @@
         
         {   "title": "France - Hyeres - L'Almanarre - Windguru",
             "url": "https://www.windguru.cz/501010",
-            "id": 2051,
+            "id": 2300,
             "location": {
                 "name": "Spiaggia L'Almanarre",
                 "address": "",
@@ -2891,7 +2892,7 @@
         },
         {   "title": "France - Hyeres - La Mandrague - Windguru",
             "url": "https://www.windguru.cz/48627",
-            "id": 2052,
+            "id": 2301,
             "location": {
                 "name": "Spiaggia La Mandrague",
                 "address": "",
@@ -2913,7 +2914,7 @@
         },
         {   "title": "France - Six Fours Les Plages - La Coudouliere - Windguru",
             "url": "https://www.windguru.cz/29464",
-            "id": 2061,
+            "id": 2302,
             "location": {
                 "name": "La Coudouliere",
                 "address": "Cor de la Coudoulière",
@@ -2935,7 +2936,7 @@
         },
         {   "title": "France - Six Fours Les Plages - Le Brusc - Windguru",
             "url": "https://www.windguru.cz/48623",
-            "id": 2062,
+            "id": 2303,
             "location": {
                 "name": "La Cahute Gliss Center (Le Brusc)",
                 "address": "Cor du cros, Plage des Charmettes",
@@ -2957,7 +2958,7 @@
         },
         {   "title": "France - Sanary-sur-Mer - Brutal Beach - Windguru",
             "url": "https://www.windguru.cz/824",
-            "id": 2063,
+            "id": 2304,
             "location": {
                 "name": "Brutal Beach",
                 "address": "Plage de Bonnegrâce",
@@ -2979,7 +2980,7 @@
         },
         {   "title": "France - Six Fours Les Plages - Bandol - Windguru",
             "url": "https://www.windguru.cz/48620",
-            "id": 2064,
+            "id": 2305,
             "location": {
                 "name": "Bandol",
                 "address": "Avenue de la Liberation",
@@ -3002,7 +3003,7 @@
         
         {   "title": "Holland - Aalsmeer - Isola del Surf - Windfinder",
             "url": "https://www.wsca.nl/weerstation/#tab-f45c5f282abd6fd26bc",
-            "id": 2056,
+            "id": 2400,
             "location": {
                 "name": "Windsurf Club Aalsmeer",
                 "address": "Kudelstaartseweg 20",
@@ -3024,7 +3025,7 @@
         },
         {   "title": "Brasil - Praia do Maceiò - SaBarra - Windguru",
             "url": "https://www.windguru.cz/841074",
-            "id": 2059,
+            "id": 2500,
             "location": {
                 "name": "Windsurf Club SaBarra Brasile",
                 "address": "Praia Do Maceió",
@@ -3046,7 +3047,7 @@
         },
         {   "title": "Brasil - Jericoacoara - Windguru",
             "url": "https://www.windguru.cz/561",
-            "id": 2060,
+            "id": 2501,
             "location": {
                 "name": "Ticowind Jeri",
                 "address": "Rua da Praia, 30",
@@ -3292,7 +3293,7 @@
         
         {   "title": "France - Hyeres Almanarre, Hyeres Ayguade - ProvenceMed Webcams",
             "url": "https://www.provencemed.com/it/webcam/",
-            "id": 3015,
+            "id": 3014,
             "metadata": {
                 "kind": "other",
                 "preferred": false
@@ -3300,7 +3301,7 @@
         },
         {   "title": "Vision Environment",
             "url": "https://www.vision-environnement.com/webcams/italia",
-            "id": 3016,
+            "id": 3015,
             "metadata": {
                 "kind": "other",
                 "service": "vision_environnement",
@@ -3310,7 +3311,7 @@
         
         {   "title": "SpotFav Webcams",
             "url": "https://www.spotfav.com/dashboard/home",
-            "id": 3017,
+            "id": 3016,
             "metadata": {
                 "kind": "other",
                 "preferred": false
