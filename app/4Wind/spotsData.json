@@ -906,7 +906,7 @@
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/ladispoli-roma.html",
             "id": 1046,
             "location": {
-                "name": "Marina di San Nicola",
+                "name": "Chalet Al Mare",
                 "address": "Via Diana",
                 "city": "Marina di San Nicola, Ladispoli",
                 "code": "00055",
@@ -921,6 +921,27 @@
             "metadata": {
                 "kind": "webcam",
                 "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Ladispoli - Marina di San Nicola",
+            "url": "https://stazioni3.soluzionimeteo.it/freekitermsn/indexMobile.php",
+            "id": 1059,
+            "location": {
+                "name": "Circolo Velico Marina di San Nicola",
+                "address": "Vicolo Passaggio a Ponente",
+                "city": "Marina di San Nicola, Ladispoli",
+                "code": "00055",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.93044122498348,
+                    "longitude": 12.115373546294506
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
                 "preferred": false
             }
         },
@@ -1096,6 +1117,71 @@
             "metadata": {
                 "kind": "webcam",
                 "service": "skylinewebcams",
+                "preferred": false
+            }
+        },
+
+        {   "title": "Molise - Termoli - Vistalive Spiaggia Sant’Antonio",
+            "url": "https://vistalive.it/termoli-lungomare",
+            "id": 1056,
+            "location": {
+                "name": "Termoli Spiaggia Sant’Antonio",
+                "address": "Lungomare Colombo",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.00457072041425,
+                    "longitude": 14.995895431577061
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },
+        {   "title": "Molise - Termoli - Vistalive Trabucco",
+            "url": "https://vistalive.it/termoli-trabucco",
+            "id": 1057,
+            "location": {
+                "name": "Termoli Trabucco",
+                "address": "Viale dei Trabucchi",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.005068046603114,
+                    "longitude": 14.995429953446381
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },
+        {   "title": "Molise - Termoli - Vedetta Circolo Velico",
+            "url": "https://vedetta.org/webcam/italia/molise/campobasso/termoli-circolo-velico",
+            "id": 1058,
+            "location": {
+                "name": "Termoli Circolo Velico",
+                "address": "Viale Marinai d'Italia",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.996950964870756,
+                    "longitude": 15.000039277305579
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
                 "preferred": false
             }
         },
@@ -2506,6 +2592,73 @@
                 "coordinate": {
                     "latitude": 41.287037284430966,
                     "longitude": 13.259032759943
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        
+        {   "title": "Molise - Termoli - Windfinder Rio Vivo",
+            "url": "https://it.windfinder.com/forecast/termoli_rio-vivo",
+            "id": 2078,
+            "location": {
+                "name": "Rio Vivo",
+                "address": "Passeggiata di Rio Vivo",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.99198505916335,
+                    "longitude": 15.003037013128024
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Molise - Termoli - Windguru",
+            "url": "https://www.windguru.cz/19429",
+            "id": 2079,
+            "location": {
+                "name": "Campomarino Lido",
+                "address": "Lungomare degli Aviatori",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.96204388349089,
+                    "longitude": 15.055506054180656
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "Molise - Termoli - Windguru Kitebeach",
+            "url": "https://www.windguru.cz/19429",
+            "id": 2080,
+            "location": {
+                "name": "Kitebeach",
+                "address": "SS 16 Adriatica",
+                "city": "Termoli",
+                "code": "86039",
+                "province": "CB",
+                "region": "Molise",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.0171779032821,
+                    "longitude": 14.919127630345821
                 }
             },
             "metadata": {
