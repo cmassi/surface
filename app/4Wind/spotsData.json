@@ -2604,9 +2604,31 @@
                 "preferred": false
             }
         },
+        {   "title": "Lazio - Passoscuro - Windfinder",
+            "url": "https://it.windfinder.com/forecast/passo_oscuro",
+            "id": 2056,
+            "location": {
+                "name": "Passoscuro Kite Spot",
+                "address": "Via Ghilarza, 1",
+                "city": "Fiumicino",
+                "code": "00050",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.89484272250513,
+                    "longitude": 12.161124206045992
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Fregene - Windfinder",
             "url": "https://it.windfinder.com/forecast/fregene",
-            "id": 2056,
+            "id": 2057,
             "location": {
                 "name": "Fregene Lungomare",
                 "address": "Lungomare di Levante",
@@ -2628,7 +2650,7 @@
         },
         {   "title": "Lazio - Fiumicino - Windfinder",
             "url": "https://it.windfinder.com/forecast/mediterraneo-beach_fiumicino",
-            "id": 2057,
+            "id": 2058,
             "location": {
                 "name": "Fiumicino Lungomare",
                 "address": "Lungomare della salute",
@@ -2650,7 +2672,7 @@
         },
         {   "title": "Lazio - Lido di Ostia - Windfinder",
             "url": "https://it.windfinder.com/forecast/lido_di_ostia",
-            "id": 2058,
+            "id": 2059,
             "location": {
                 "name": "Ostia Lungomare",
                 "address": "Lungomare Caio Duilio",
@@ -2672,7 +2694,7 @@
         },
         {   "title": "Lazio - Torvaianica - Windfinder",
             "url": "https://it.windfinder.com/forecast/torvaianica",
-            "id": 2059,
+            "id": 2060,
             "location": {
                 "name": "Torvaianica",
                 "address": "Viale Spagna",
@@ -2694,7 +2716,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Lido di Cincinnato",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2060,
+            "id": 2061,
             "location": {
                 "name": "Lido di Cincinnato",
                 "address": "Via dei Lillà",
@@ -2716,7 +2738,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Porto di Anzio",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2061,
+            "id": 2062,
             "location": {
                 "name": "Porto di Anzio",
                 "address": "Molo Pamphilj",
@@ -2738,7 +2760,7 @@
         },
         {   "title": "Lazio - Nettuno - Windfinder Marina di Nettuno",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2062,
+            "id": 2063,
             "location": {
                 "name": "Marina di Nettuno",
                 "address": "Via Antonio Gramsci",
@@ -2760,7 +2782,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windfinder Marina di Terracina",
             "url": "https://it.windfinder.com/forecast/marina_di_terracina_lazio_italy",
-            "id": 2063,
+            "id": 2064,
             "location": {
                 "name": "Marina di Terracina",
                 "address": "Via del Molo",
@@ -2782,7 +2804,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windguru Spiaggia di Levante",
             "url": "https://www.windguru.cz/49041",
-            "id": 2064,
+            "id": 2065,
             "location": {
                 "name": "Spiaggia di Levante",
                 "address": "Lungomare Matteotti",
@@ -2805,7 +2827,7 @@
         
         {   "title": "Molise - Termoli - Windfinder Rio Vivo",
             "url": "https://it.windfinder.com/forecast/termoli_rio-vivo",
-            "id": 2065,
+            "id": 2066,
             "location": {
                 "name": "Rio Vivo",
                 "address": "Passeggiata di Rio Vivo",
@@ -2827,7 +2849,7 @@
         },
         {   "title": "Molise - Termoli - Windguru",
             "url": "https://www.windguru.cz/19429",
-            "id": 2066,
+            "id": 2067,
             "location": {
                 "name": "Campomarino Lido",
                 "address": "Lungomare degli Aviatori",
@@ -2849,7 +2871,7 @@
         },
         {   "title": "Molise - Termoli - Windguru Kitebeach",
             "url": "https://www.windguru.cz/19429",
-            "id": 2067,
+            "id": 2068,
             "location": {
                 "name": "Kitebeach",
                 "address": "SS 16 Adriatica",
