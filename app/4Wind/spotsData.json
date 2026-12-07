@@ -816,10 +816,78 @@
                 "preferred": false
             }
         },
+
         
+        
+        
+        {   "title": "Lazio - Lago di Bracciano, Trevignano Romano - Oltre Bar",
+            "url": "https://www.turismometeo.it/webcam/trevignano-romano-lago-di-bracciano-rm-vista-da-oltre-bar",
+            "id": 1038,
+            "location": {
+                "name": "Oltre Bar",
+                "address": "Via della Rena, 54",
+                "city": "Trevignano Romano",
+                "code": "00069",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.157371045453495,
+                    "longitude": 12.236431138505905
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lago di Bracciano - Vedetta",
+            "url": "https://vedetta.org/webcam/italia/lazio/roma/lago-di-bracciano",
+            "id": 1039,
+            "location": {
+                "name": "Lago di Bracciano",
+                "address": "",
+                "city": "Bracciano",
+                "code": "00062",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.10842106582633,
+                    "longitude": 12.184331634719118
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lago di Bracciano - Vedetta Centro Surf Bracciano",
+            "url": "https://centrosurfbracciano.it/meteo",
+            "id": 1040,
+            "location": {
+                "name": "Centro Surf Bracciano",
+                "address": "Via G. Argenti, 4",
+                "city": "Bracciano",
+                "code": "00062",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.10858213695575,
+                    "longitude": 12.183413504193439
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Tarquinia - YouTube",
             "url": "https://www.youtube.com/watch?v=0WNvpB8TGBE",
-            "id": 1038,
+            "id": 1041,
             "location": {
                 "name": "Stabilimento balneare La Pineta",
                 "address": "Lungomare dei Tirreni, 7",
@@ -837,9 +905,10 @@
                 "kind": "webcam",
                 "preferred": false
             }
-        },        {   "title": "Lazio - Santa Marinella",
+        },
+        {   "title": "Lazio - Santa Marinella",
             "url": "https://www.meteosantamarinella.it/webcamtab.php",
-            "id": 1039,
+            "id": 1042,
             "location": {
                 "name": "Santa Marinella",
                 "address": "Lungomare G. Marconi",
@@ -858,9 +927,31 @@
                 "preferred": false
             }
         },
+        {   "title": "Lazio - Campo di Mare, Cerveteri",
+            "url": "https://vedetta.org/webcam/italia/lazio/roma/cerveteri/",
+            "id": 1043,
+            "location": {
+                "name": "Ezio alla Torretta",
+                "address": "Lungomare dei Navigatori Etruschi, 3",
+                "city": "Cerveteri",
+                "code": "00052",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.96745434449091,
+                    "longitude": 12.040475274484196
+                }
+            },
+            "metadata": {
+                "kind": "webcam",
+                "service": "vedetta",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Ladispoli - Circolo Nautico e Pesca - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/circolo-nautico-di-ladispoli.html",
-            "id": 1040,
+            "id": 1044,
             "location": {
                 "name": "Circolo Nautico e Pesca",
                 "address": "Lungomare Marco Polo, 1",
@@ -882,7 +973,7 @@
         },
         {   "title": "Lazio - Ladispoli - Hotel Miramare - Skyline",
             "url": "https://www.skylinewebcams.com/en/webcam/italia/lazio/roma/ladispoli.html",
-            "id": 1041,
+            "id": 1045,
             "location": {
                 "name": "Hotel Miramare",
                 "address": "Via Trieste, 3",
@@ -904,7 +995,7 @@
         },
         {   "title": "Lazio - Ladispoli - Marina di San Nicola - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/ladispoli-roma.html",
-            "id": 1042,
+            "id": 1046,
             "location": {
                 "name": "Chalet Al Mare",
                 "address": "Via Diana",
@@ -926,7 +1017,7 @@
         },
         {   "title": "Lazio - Ladispoli - Marina di San Nicola",
             "url": "https://stazioni3.soluzionimeteo.it/freekitermsn/indexMobile.php",
-            "id": 1043,
+            "id": 1047,
             "location": {
                 "name": "Circolo Velico Marina di San Nicola",
                 "address": "Vicolo Passaggio a Ponente",
@@ -947,7 +1038,7 @@
         },
         {   "title": "Lazio - Fregene - Sogno del mare Surf School - Skyline",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/fregene.html",
-            "id": 1044,
+            "id": 1048,
             "location": {
                 "name": "Sogno del mare Surf School",
                 "address": "Lungomare di Ponente",
@@ -969,7 +1060,7 @@
         },
         {   "title": "Lazio - Fregene - Vela Sporting Club",
             "url": "https://www.povelasrtingclub.it/pages/la-nostra-stazione-meteo",
-            "id": 1045,
+            "id": 1049,
             "location": {
                 "name": "Vela Sporting Club",
                 "address": "Lungomare di Levante, 28",
@@ -990,7 +1081,7 @@
         },
         {   "title": "Lazio - Fregene - Point Break Surf School - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lazio/roma/fregene-sud",
-            "id": 1046,
+            "id": 1050,
             "location": {
                 "name": "Point Break Surf School",
                 "address": "Piazza Pedaso, 1",
@@ -1012,7 +1103,7 @@
         },
         {   "title": "Lazio - Ostia - Skyline Lega Navale Italiana",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/lido-ostia.html",
-            "id": 1047,
+            "id": 1051,
             "location": {
                 "name": "Lega Navale Italiana",
                 "address": "Lungomare Caio Duilio, 36",
@@ -1034,7 +1125,7 @@
         },
         {   "title": "Lazio - Torvaianica - Skyline Kitesurfing Ostia",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/spiaggia-di-torvaianica.html",
-            "id": 1048,
+            "id": 1052,
             "location": {
                 "name": "Kitesurfing Ostia - Scuola Kitesurf WingFoil",
                 "address": "Lungomare delle Sirene, 447",
@@ -1056,7 +1147,7 @@
         },
         {   "title": "Lazio - Anzio - Vedetta",
             "url": "https://vedetta.org/webcam/italia/lazio/roma/anzio-lido-di-cincinnato",
-            "id": 1049,
+            "id": 1053,
             "location": {
                 "name": "Lido di Cincinnato",
                 "address": "Via delle Robinie",
@@ -1078,7 +1169,7 @@
         },
         {   "title": "Lazio - Anzio - Skyline Bagni Tortuga",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/roma/anzio.html",
-            "id": 1050,
+            "id": 1054,
             "location": {
                 "name": "Bagni Tortuga",
                 "address": "Via Ardeatina, 103/105",
@@ -1100,7 +1191,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Skyline Coral Beach Club",
             "url": "https://www.skylinewebcams.com/it/webcam/italia/lazio/latina/terracina.html",
-            "id": 1051,
+            "id": 1055,
             "location": {
                 "name": "Coral Beach Club",
                 "address": "Viale Circe, 116",
@@ -1123,7 +1214,7 @@
 
         {   "title": "Molise - Termoli - Vistalive Spiaggia Sant’Antonio",
             "url": "https://vistalive.it/termoli-lungomare",
-            "id": 1052,
+            "id": 1056,
             "location": {
                 "name": "Termoli Spiaggia Sant’Antonio",
                 "address": "Lungomare Colombo",
@@ -1144,7 +1235,7 @@
         },
         {   "title": "Molise - Termoli - Vistalive Trabucco",
             "url": "https://vistalive.it/termoli-trabucco",
-            "id": 1053,
+            "id": 1057,
             "location": {
                 "name": "Termoli Trabucco",
                 "address": "Viale dei Trabucchi",
@@ -1165,7 +1256,7 @@
         },
         {   "title": "Molise - Termoli - Vedetta Circolo Velico",
             "url": "https://vedetta.org/webcam/italia/molise/campobasso/termoli-circolo-velico",
-            "id": 1054,
+            "id": 1058,
             "location": {
                 "name": "Termoli Circolo Velico",
                 "address": "Viale Marinai d'Italia",
@@ -2315,9 +2406,119 @@
             }
         },
         
+        {   "title": "Lazio - Lago di Bracciano - Windguru",
+            "url": "https://www.windguru.cz/723369",
+            "id": 2047,
+            "location": {
+                "name": "Lago di Bracciano",
+                "address": "",
+                "city": "Bracciano",
+                "code": "00062",
+                "province": "VT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.10859756995675,
+                    "longitude": 12.183970511104164
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lago di Bracciano - Windfinder Centro Surf",
+            "url": "https://it.windfinder.com/forecast/bracciano_centro_surf",
+            "id": 2048,
+            "location": {
+                "name": "Centro Surf Bracciano",
+                "address": "Via G. Argenti, 4",
+                "city": "Bracciano",
+                "code": "00062",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.10899821001822,
+                    "longitude": 12.183300603838154
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lago di Bracciano - Windfinder Vigna di Valle",
+            "url": "https://it.windfinder.com/forecast/vigna_di_valle",
+            "id": 2049,
+            "location": {
+                "name": "Vigna di Valle",
+                "address": "",
+                "city": "Bracciano",
+                "code": "00062",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.080881247972606,
+                    "longitude": 12.213198918813944
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Lago di Bracciano - Windguru Vigna di Valle",
+            "url": "https://www.windguru.cz/41285",
+            "id": 2050,
+            "location": {
+                "name": "Antico Chiosco",
+                "address": "Via Eugenio Montale, 7",
+                "city": "Anguillara Sabazia",
+                "code": "00061",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.081321390039115,
+                    "longitude": 12.236946964137443
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windguru",
+                "preferred": false
+            }
+        },
+        {   "title": "Lazio - Tarquinia - Windfinder Sant'Agostino",
+            "url": "https://it.windfinder.com/forecast/sant_agostino",
+            "id": 2051,
+            "location": {
+                "name": "Spiaggia Sant'Agostino",
+                "address": "Via Ugo Neri, 7",
+                "city": "Tarquinia",
+                "code": "01016",
+                "province": "VT",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 42.16643577544524,
+                    "longitude": 11.738318742808511
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Tarquinia - Windfinder AssoNautica",
             "url": "https://it.windfinder.com/forecast/assonautica-tarquinia",
-            "id": 2047,
+            "id": 2052,
             "location": {
                 "name": "AssoNautica",
                 "address": "Lido di Tarquinia",
@@ -2339,7 +2540,7 @@
         },
         {   "title": "Lazio - Tarquinia - WindyCom",
             "url": "https://www.windy.com/42.224/11.706?41.652,11.706,8,p:wind",
-            "id": 2048,
+            "id": 2053,
             "location": {
                 "name": "Tarquinia",
                 "address": "Lungomare dei giardini",
@@ -2359,9 +2560,31 @@
                 "preferred": false
             }
         },
+        {   "title": "Lazio - Cerveteri - Windfinder Campo di Mare",
+            "url": "https://it.windfinder.com/forecast/campo_di_mare_ladispoli",
+            "id": 2054,
+            "location": {
+                "name": "Scuola Kitesurf Roma Nord",
+                "address": "Lungomare dei Navigatori Etruschi",
+                "city": "Cerveteri",
+                "code": "00052",
+                "province": "RM",
+                "region": "Lazio",
+                "country": "Italy",
+                "coordinate": {
+                    "latitude": 41.974522886406746,
+                    "longitude": 12.034201630999991
+                }
+            },
+            "metadata": {
+                "kind": "forecast",
+                "service": "windfinder",
+                "preferred": false
+            }
+        },
         {   "title": "Lazio - Ladispoli - Windfinder",
             "url": "https://it.windfinder.com/forecast/ladispoli",
-            "id": 2049,
+            "id": 2055,
             "location": {
                 "name": "Ladispoli",
                 "address": "Lungomare Marco Polo",
@@ -2381,31 +2604,9 @@
                 "preferred": false
             }
         },
-        {   "title": "Lazio - Ladispoli - Windfinder Campo di Mare",
-            "url": "https://it.windfinder.com/forecast/campo_di_mare_ladispoli",
-            "id": 2050,
-            "location": {
-                "name": "Ocean Surf Beach",
-                "address": "Lungomare dei Navigatori Etruschi",
-                "city": "Cerveteri",
-                "code": "00052",
-                "province": "RM",
-                "region": "Lazio",
-                "country": "Italy",
-                "coordinate": {
-                    "latitude": 41.969565370740455,
-                    "longitude": 12.038621783966255
-                }
-            },
-            "metadata": {
-                "kind": "forecast",
-                "service": "windfinder",
-                "preferred": false
-            }
-        },
         {   "title": "Lazio - Fregene - Windfinder",
             "url": "https://it.windfinder.com/forecast/fregene",
-            "id": 2051,
+            "id": 2056,
             "location": {
                 "name": "Fregene Lungomare",
                 "address": "Lungomare di Levante",
@@ -2427,7 +2628,7 @@
         },
         {   "title": "Lazio - Fiumicino - Windfinder",
             "url": "https://it.windfinder.com/forecast/mediterraneo-beach_fiumicino",
-            "id": 2052,
+            "id": 2057,
             "location": {
                 "name": "Fiumicino Lungomare",
                 "address": "Lungomare della salute",
@@ -2449,7 +2650,7 @@
         },
         {   "title": "Lazio - Lido di Ostia - Windfinder",
             "url": "https://it.windfinder.com/forecast/lido_di_ostia",
-            "id": 2053,
+            "id": 2058,
             "location": {
                 "name": "Ostia Lungomare",
                 "address": "Lungomare Caio Duilio",
@@ -2471,7 +2672,7 @@
         },
         {   "title": "Lazio - Torvaianica - Windfinder",
             "url": "https://it.windfinder.com/forecast/torvaianica",
-            "id": 2054,
+            "id": 2059,
             "location": {
                 "name": "Torvaianica",
                 "address": "Viale Spagna",
@@ -2493,7 +2694,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Lido di Cincinnato",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2055,
+            "id": 2060,
             "location": {
                 "name": "Lido di Cincinnato",
                 "address": "Via dei Lillà",
@@ -2515,7 +2716,7 @@
         },
         {   "title": "Lazio - Anzio - Windfinder Porto di Anzio",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2056,
+            "id": 2061,
             "location": {
                 "name": "Porto di Anzio",
                 "address": "Molo Pamphilj",
@@ -2537,7 +2738,7 @@
         },
         {   "title": "Lazio - Nettuno - Windfinder Marina di Nettuno",
             "url": "https://it.windfinder.com/forecast/lido_di_cincinnato",
-            "id": 2057,
+            "id": 2062,
             "location": {
                 "name": "Marina di Nettuno",
                 "address": "Via Antonio Gramsci",
@@ -2559,7 +2760,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windfinder Marina di Terracina",
             "url": "https://it.windfinder.com/forecast/marina_di_terracina_lazio_italy",
-            "id": 2058,
+            "id": 2063,
             "location": {
                 "name": "Marina di Terracina",
                 "address": "Via del Molo",
@@ -2581,7 +2782,7 @@
         },
         {   "title": "Lazio - Terracina (Latina) - Windguru Spiaggia di Levante",
             "url": "https://www.windguru.cz/49041",
-            "id": 2059,
+            "id": 2064,
             "location": {
                 "name": "Spiaggia di Levante",
                 "address": "Lungomare Matteotti",
@@ -2604,7 +2805,7 @@
         
         {   "title": "Molise - Termoli - Windfinder Rio Vivo",
             "url": "https://it.windfinder.com/forecast/termoli_rio-vivo",
-            "id": 2060,
+            "id": 2065,
             "location": {
                 "name": "Rio Vivo",
                 "address": "Passeggiata di Rio Vivo",
@@ -2626,7 +2827,7 @@
         },
         {   "title": "Molise - Termoli - Windguru",
             "url": "https://www.windguru.cz/19429",
-            "id": 2061,
+            "id": 2066,
             "location": {
                 "name": "Campomarino Lido",
                 "address": "Lungomare degli Aviatori",
@@ -2648,7 +2849,7 @@
         },
         {   "title": "Molise - Termoli - Windguru Kitebeach",
             "url": "https://www.windguru.cz/19429",
-            "id": 2062,
+            "id": 2067,
             "location": {
                 "name": "Kitebeach",
                 "address": "SS 16 Adriatica",
